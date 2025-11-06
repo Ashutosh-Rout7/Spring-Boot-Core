@@ -1,0 +1,5 @@
+status = error
+name = PropertiesConfig
+rootLogger.level = debug
+rootLogger.appenderRefs = stdout
+rootLogger.appenderRef.stdout.ref = Console

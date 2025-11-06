@@ -1,0 +1,5 @@
+package in.sp.main.security;
+
+public class WebSecurityConfig {
+
+}

@@ -1,0 +1,16 @@
+package in.sp.main;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+public class Mainapp1
+{
+    // Create Logger instance
+    private static final Logger logger = LogManager.getLogger(Mainapp1.class);
+
+    public static void main(String[] args) 
+    {
+        // Log a fatal message
+        logger.fatal("This is a FATAL message - the system will shut down due to a critical error!");
+    }
+}

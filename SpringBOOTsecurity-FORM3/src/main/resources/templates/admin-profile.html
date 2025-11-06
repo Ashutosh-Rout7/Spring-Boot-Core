@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>adminprofile</title>
+</head>
+<body style="background-color: #fffed4">
+<h2>Welcome : Admin</h2>
+  <form th:action="@{/logout}" method="post" >
+         <input name="_csrf" type="hidden" value="qQhAmgIsElD4KBjD9YXpToM6k_95pb0HG_CCC0C3OcmCrmZDmTtwrzJJI2nVTX31xqjdL7EDvp1IlIgqKpXkMnOBCP3kywIl" />
+        <button type="submit">Log Out</button>
+      </form>
+</body>
+</html>

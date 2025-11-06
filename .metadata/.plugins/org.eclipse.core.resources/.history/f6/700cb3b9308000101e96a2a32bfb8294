@@ -1,0 +1,20 @@
+package in.sp.main.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import in.sp.main.entity.student;
+import in.sp.main.repository.StrudentRepository;
+
+public class StudentServiceimpl implements StudentService
+{
+	@Autowired
+  private StrudentRepository stdr;
+	@Override
+	public student getstddetailsbyrollno(int rollno)
+	{
+	   student std=	stdr.findByRollno(rollno);
+	     
+		return std;
+	}
+
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+ <div th:switch="${mod_day}">
+ 
+ <span th:case="'monday'">today is monday</span>
+ <span th:case="'sunday'">today is sunday</span>
+ <span th:case="'tuesday'">today is tuesday</span>
+ <span th:case="'wedneshday'">today is wedneshday</span>
+ <span th:case="'thrusday'">today is thrusday</span>
+ <span th:case="'friday'">today is friday</span>
+ <span th:case="'saturday'">today is saturday</span>
+ </div>
+</body>
+</html>

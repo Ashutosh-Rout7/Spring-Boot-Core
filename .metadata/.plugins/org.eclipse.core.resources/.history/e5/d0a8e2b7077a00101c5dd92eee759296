@@ -1,0 +1,7 @@
+rootLogger=INFO,FILE
+
+appender.file.name = FILE
+appender.file.type = file
+appender.file.fileName=d:/mylog4j.html
+appender.file.layout.type = HtmlLayout
+

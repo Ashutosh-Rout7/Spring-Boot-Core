@@ -1,0 +1,4 @@
+spring.application.name=loggingdem1
+
+#logging.level.root=DEBUG
+logging.level.in.sp.main=DEBUG

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div th:if="${modadmin}">
+ <h3>Welcome :sec A</h3>
+</div>
+<div th:unless="${modadmin}">
+ <h3>Welcome :sec B</h3>
+</div>
+</body>
+</html>

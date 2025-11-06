@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+ <!--  
+ <div th:with="no1=100,no2=50">
+   <h3><span th:text="${no1}"></span></h3>
+   <h3><span th:text="${no2}"></span></h3>
+    <h3><span th:text="${'sum of no1 and no2 is'+(no1+ no2)}"></span></h3>
+ </div>
+ 
+ -->
+   <h3><span th:text="${#strings.toUpperCase('deepak')}"></span></h3>
+      <h3><span th:text="${#strings.toLowerCase('ALOK BHYUAN')}"></span></h3>
+         
+         <div th:with="name=somya">
+           <h3><span th:text="${#strings.length(name)}"></span></h3>
+         </div>
+</body>
+</html>

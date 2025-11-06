@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>login page</title>
+</head>
+<body>
+   <h1>LOGIN HERE</h1>
+     
+     <a href="">LOGIN with Google</a>
+</body>
+</html>

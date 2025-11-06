@@ -1,0 +1,13 @@
+package in.sp.main;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ConnectionPool1Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ConnectionPool1Application.class, args);
+	}
+
+}

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html  xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>login page</title>
+</head>
+<body style="background-color: #fffed4">
+ <h3>login here</h3>
+ <form th:"@{/loginform}" method=post>
+    Username:<input type="text" name="username"/> <br/><br/>
+    Password:<input type="password" name="pasword"/> <br/><br/>
+       <input type="submit" value="login"/>
+ </form>
+</body>
+</html>

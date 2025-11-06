@@ -1,0 +1,5 @@
+spring.application.name=loggingdem1
+
+#logging.level.root=DEBUG
+#logging.level.in.sp.main=DEBUG
+logging.pattern.console=[%d{dd-mm-yyyy HH:mm:ss}] [%-5level] -%msg%n

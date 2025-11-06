@@ -1,0 +1,5 @@
+.level=INFO
+handlers=java.util.logging.FileHandler
+
+java.util.logging.FileHandler.pattern=D:/bikilog.html
+java.util.logging.FileHandler.formatter=java.util.logging.SimpleFormatter

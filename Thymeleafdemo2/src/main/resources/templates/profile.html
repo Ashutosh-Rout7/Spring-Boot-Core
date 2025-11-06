@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div th:if="${modadmin}">
+ <h3>Welcome :ADMIN</h3>
+</div>
+
+<div th:if="${ not modadmin}">
+ <h3>Welcome :USER</h3>
+</div>
+
+<div th:if="${100<200}">
+ <h3>hello</h3>
+</div>
+</body>
+</html>
